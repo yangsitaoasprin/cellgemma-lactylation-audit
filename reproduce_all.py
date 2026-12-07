@@ -8,7 +8,20 @@ Rows whose intermediate output is not deposited are marked not-verified rather t
 """
 import itertools, json, os, re
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(os.path.abspath(__file__))          # repository root
+DATA = os.path.join(BASE, "data")
+DUMPS = os.path.join(DATA, "dumps")
+ARTIFACTS = os.path.join(DATA, "artifacts")
+LEDGER = os.path.join(BASE, "ledger")
+
+
+def _find(name, *dirs):
+    """Locate an input in the repository layout, falling back to the root (old layout)."""
+    for d in dirs + (BASE,):
+        p = os.path.join(d, name)
+        if os.path.exists(p):
+            return p
+    return os.path.join(dirs[0] if dirs else BASE, name)
 CORE = ["ATF3", "ATF4", "ATF5", "DDIT3", "DDIT4", "EIF4EBP1", "TRIB3", "XBP1"]
 ONE = ["MTHFD2", "PHGDH", "PSAT1", "PSPH", "SHMT2", "SLC7A11", "CTH"]
 SET15 = CORE + ONE
@@ -16,7 +29,7 @@ rows = []
 
 
 def blocks(fn):
-    p = os.path.join(BASE, fn)
+    p = _find(fn, DUMPS)
     s = open(p, encoding="utf-8", errors="replace").read()
     out = []
     for b in re.split(r"^### ", s, flags=re.M)[1:]:
@@ -129,7 +142,7 @@ if os.path.exists(_ctl):
 # ---- optional: the pathway evaluation artifacts -----------------------------
 # corrected_pathway_eval.json holds the 29 pre-declared hypotheses and the per-cell empty-prompt
 # noise; custom_geneset_eval.json holds the self-knockdown tally and the machinery-touch summary.
-_cpe = os.path.join(BASE, "corrected_pathway_eval.json")
+_cpe = _find("corrected_pathway_eval.json", ARTIFACTS)
 if os.path.exists(_cpe):
     _d = json.load(open(_cpe, encoding="utf-8"))
     add("4.8", "pre-declared hypothesis hits", "%d/%d raw, %d/%d corrected"
@@ -145,17 +158,19 @@ if os.path.exists(_cpe):
 elif os.path.exists(_ec):
     pass
 if not os.path.exists(os.path.join(BASE, "controls_sample.json")):
-    for _sec, _q, _why in (
-            ("3.6", "background gene set", "download controls_sample.json from google/cellgemma-e4b"),
-            ("4.9", "machinery genes visible in K562",
+    for _sec, _q, _v, _why in (
+            ("3.6", "background gene set", "19,831 genes",
              "download controls_sample.json from google/cellgemma-e4b"),
-            ("4.8", "strongest empty-prompt pathway p",
+            ("4.9", "machinery genes visible in K562", "1 of 19 (HDAC1 at position 386)",
+             "download controls_sample.json from google/cellgemma-e4b"),
+            ("4.8", "strongest empty-prompt pathway p", "4.2e-10",
              "download the Hallmark GMT from MSigDB as _h2023.gmt"),
-            ("4.8", "side-summed significant pathways per cell",
+            ("4.8", "side-summed significant pathways per cell", "5 to 19 of 50",
              "download the Hallmark GMT from MSigDB as _h2023.gmt")):
-        add(_sec, _q, "as printed", "as printed", "n/a", "THIRD-PARTY FILE ABSENT", "not-verified", _why)
+        add(_sec, _q, _v, "as printed in the manuscript", "n/a",
+            "THIRD-PARTY FILE ABSENT", "not-verified", _why)
 
-_rep = os.path.join(BASE, "通路级结论补空对照与修正_20261206.md")
+_rep = _find("通路级结论补空对照与修正_20261206.md", os.path.join(BASE, "docs"), BASE)
 if os.path.exists(_rep):
     _t = open(_rep, encoding="utf-8").read()
     _rows = [(n.strip(), int(a)) for n, a, _ in
@@ -169,7 +184,7 @@ if os.path.exists(_rep):
         "1 run per prediction", "通路级结论补空对照与修正_20261206.md (per-prediction table)",
         "verified-exact", "the per-prediction rows sum to the printed total; 5.0% is the nominal rate")
 
-_ec = os.path.join(BASE, "empty_controls.json")
+_ec = _find("empty_controls.json", ARTIFACTS)
 if os.path.exists(_ec) and os.path.exists(os.path.join(BASE, "_h2023.gmt")):
     from scipy.stats import hypergeom as _hg
     _E = json.load(open(_ec, encoding="utf-8"))
@@ -203,7 +218,7 @@ if os.path.exists(_ec) and os.path.exists(os.path.join(BASE, "_h2023.gmt")):
         "top 60 per side, the two sides summed", "1 run per cell", "empty_controls.json",
         "verified-exact", "the text prints 5 to 19 from corrected_pathway_eval.json control_noise")
 
-_cge = os.path.join(BASE, "custom_geneset_eval.json")
+_cge = _find("custom_geneset_eval.json", ARTIFACTS)
 if os.path.exists(_cge):
     _g = json.load(open(_cge, encoding="utf-8"))["isr_touch_summary"]
     add("4.9", "machinery-touch summary (94-prediction subset)",
@@ -212,7 +227,7 @@ if os.path.exists(_cge):
         "writer or eraser gene present in the up or down list", "1 run per prediction",
         "custom_geneset_eval.json", "verified-exact", "AARS1 does not appear in this subset")
 
-json.dump(rows, open(os.path.join(BASE, "DERIVED_NUMBERS.json"), "w", encoding="utf-8"),
+json.dump(rows, open(os.path.join(LEDGER, "DERIVED_NUMBERS.json"), "w", encoding="utf-8"),
           indent=1, ensure_ascii=False)
 md = ["# Number provenance ledger", "",
       "Rebuilt by `reproduce_all.py` from the raw dumps. Status: verified-exact |",
@@ -222,7 +237,7 @@ md = ["# Number provenance ledger", "",
 for r in rows:
     md.append("| %s | %s | %s | %s | %s | %s | %s |" % (r["section"], r["quantity"],
               str(r["value"]).replace("|", "/"), r["convention"], r["seeds"], r["source"], r["status"]))
-open(os.path.join(BASE, "NUMBER_PROVENANCE.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
+open(os.path.join(LEDGER, "NUMBER_PROVENANCE.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
 
 from collections import Counter
 print("rows:", len(rows), dict(Counter(r["status"] for r in rows)))

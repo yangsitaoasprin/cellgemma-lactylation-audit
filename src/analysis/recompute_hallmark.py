@@ -17,8 +17,14 @@ import sys
 
 from scipy.stats import hypergeom
 
-BASE = os.path.dirname(os.path.abspath(__file__))
-GMT = os.path.join(BASE, "_h.all.gmt")
+_HERE = os.path.dirname(os.path.abspath(__file__))
+_ROOT = os.path.dirname(os.path.dirname(_HERE))          # src/analysis -> repository root
+DUMPS = os.path.join(_ROOT, "data", "dumps") if os.path.isdir(os.path.join(_ROOT, "data", "dumps")) else _HERE
+ARTIFACTS = os.path.join(_ROOT, "data", "artifacts")
+LEDGER = os.path.join(_ROOT, "ledger") if os.path.isdir(os.path.join(_ROOT, "ledger")) else _HERE
+BASE = _HERE
+
+GMT = os.path.join(_ROOT, "_h.all.gmt")
 DUMP_FILES = ("panel_empty_multiseed.txt", "panel_empty_all_sources.txt")
 
 
@@ -32,7 +38,7 @@ def hallmark():
 
 
 def blocks(fn):
-    s = open(os.path.join(BASE, fn), encoding="utf-8", errors="replace").read()
+    s = open(os.path.join(DUMPS, fn), encoding="utf-8", errors="replace").read()
     out = []
     for b in re.split(r"^### ", s, flags=re.M)[1:]:
         h, rest = b.split("\n", 1)
@@ -42,6 +48,11 @@ def blocks(fn):
                     set(dn.group(1).split()) if dn else set()))
     return out
 
+
+if not os.path.exists(GMT):
+    raise SystemExit('Hallmark GMT not found. Download '
+                     'h.all.v2023.2.Hs.symbols.gmt from MSigDB and save it as %s '
+                     '(see DATA_SOURCES.md). Only this comparison needs the gene sets.' % GMT)
 
 H = hallmark()
 ctx = [b for f in DUMP_FILES for b in blocks(f)]

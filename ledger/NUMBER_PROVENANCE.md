@@ -51,9 +51,9 @@ verified-descriptive | not-verified (no raw dump in the deposit).
 | 4.6 | AARS1 knockdown vs Sodium lactate (K562) | Jaccard 0.162, 71 shared genes | UP union DOWN | 1 run each | ala_K562_genes.txt + panel12_reset | verified-exact |
 | 4.8 | pre-declared hypothesis hits | 10/29 raw, 2/29 corrected | pathway counted as a hit when p < 0.05 in the declared direction | n/a | corrected_pathway_eval.json | verified-exact |
 | 4.8 | empty-prompt significant pathways | 5 to 19 of 50 | top 60 per side, hypergeometric, per cell sentence | 1 run per sentence | corrected_pathway_eval.json (control_noise) | verified-exact |
-| 3.6 | background gene set | as printed | as printed | n/a | THIRD-PARTY FILE ABSENT | not-verified |
-| 4.9 | machinery genes visible in K562 | as printed | as printed | n/a | THIRD-PARTY FILE ABSENT | not-verified |
-| 4.8 | strongest empty-prompt pathway p | as printed | as printed | n/a | THIRD-PARTY FILE ABSENT | not-verified |
-| 4.8 | side-summed significant pathways per cell | as printed | as printed | n/a | THIRD-PARTY FILE ABSENT | not-verified |
+| 3.6 | background gene set | 19,831 genes | as printed in the manuscript | n/a | THIRD-PARTY FILE ABSENT | not-verified |
+| 4.9 | machinery genes visible in K562 | 1 of 19 (HDAC1 at position 386) | as printed in the manuscript | n/a | THIRD-PARTY FILE ABSENT | not-verified |
+| 4.8 | strongest empty-prompt pathway p | 4.2e-10 | as printed in the manuscript | n/a | THIRD-PARTY FILE ABSENT | not-verified |
+| 4.8 | side-summed significant pathways per cell | 5 to 19 of 50 | as printed in the manuscript | n/a | THIRD-PARTY FILE ABSENT | not-verified |
 | 4.8 | pooled significant (prediction, pathway) pairs | 35 of 585 = 6.0% | each prediction tested against its own empty control, 45 pathways per prediction | 1 run per prediction | 通路级结论补空对照与修正_20261206.md (per-prediction table) | verified-exact |
 | 4.9 | machinery-touch summary (94-prediction subset) | 18 of 94 touch the machinery; 9 of 21 genes appear | writer or eraser gene present in the up or down list | 1 run per prediction | custom_geneset_eval.json | verified-exact |

@@ -11,8 +11,14 @@ carrying a plausible-looking invention.
 """
 import hashlib, json, os
 
-BASE = os.path.dirname(os.path.abspath(__file__))
-MAN = json.load(open(os.path.join(BASE, "DUMPS_MANIFEST.json"), encoding="utf-8"))
+_HERE = os.path.dirname(os.path.abspath(__file__))
+_ROOT = os.path.dirname(os.path.dirname(_HERE))          # src/analysis -> repository root
+DUMPS = os.path.join(_ROOT, "data", "dumps") if os.path.isdir(os.path.join(_ROOT, "data", "dumps")) else _HERE
+ARTIFACTS = os.path.join(_ROOT, "data", "artifacts")
+LEDGER = os.path.join(_ROOT, "ledger") if os.path.isdir(os.path.join(_ROOT, "ledger")) else _HERE
+BASE = _HERE
+
+MAN = json.load(open(os.path.join(LEDGER, "DUMPS_MANIFEST.json"), encoding="utf-8"))
 
 MODEL = "CellGemma e4b (google/cellgemma-e4b), Gemma 4 E4B, 4.5B effective parameters"
 DECODER = ("sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately "
@@ -31,7 +37,7 @@ HARNESS = {
 
 written = []
 for fn, meta in MAN.items():
-    p = os.path.join(BASE, fn)
+    p = os.path.join(DUMPS, fn)
     raw = open(p, "rb").read()
     if raw.lstrip().startswith(b"# dump:"):
         continue                                    # already annotated

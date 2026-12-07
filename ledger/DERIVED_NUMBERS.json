@@ -462,8 +462,8 @@
  {
   "section": "3.6",
   "quantity": "background gene set",
-  "value": "as printed",
-  "convention": "as printed",
+  "value": "19,831 genes",
+  "convention": "as printed in the manuscript",
   "seeds": "n/a",
   "source": "THIRD-PARTY FILE ABSENT",
   "status": "not-verified",
@@ -472,8 +472,8 @@
  {
   "section": "4.9",
   "quantity": "machinery genes visible in K562",
-  "value": "as printed",
-  "convention": "as printed",
+  "value": "1 of 19 (HDAC1 at position 386)",
+  "convention": "as printed in the manuscript",
   "seeds": "n/a",
   "source": "THIRD-PARTY FILE ABSENT",
   "status": "not-verified",
@@ -482,8 +482,8 @@
  {
   "section": "4.8",
   "quantity": "strongest empty-prompt pathway p",
-  "value": "as printed",
-  "convention": "as printed",
+  "value": "4.2e-10",
+  "convention": "as printed in the manuscript",
   "seeds": "n/a",
   "source": "THIRD-PARTY FILE ABSENT",
   "status": "not-verified",
@@ -492,8 +492,8 @@
  {
   "section": "4.8",
   "quantity": "side-summed significant pathways per cell",
-  "value": "as printed",
-  "convention": "as printed",
+  "value": "5 to 19 of 50",
+  "convention": "as printed in the manuscript",
   "seeds": "n/a",
   "source": "THIRD-PARTY FILE ABSENT",
   "status": "not-verified",

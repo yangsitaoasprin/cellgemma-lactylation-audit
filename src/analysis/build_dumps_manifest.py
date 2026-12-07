@@ -6,12 +6,18 @@ reader can verify it independently: hash the bytes after the header and compare 
 """
 import hashlib, json, os, re
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+_HERE = os.path.dirname(os.path.abspath(__file__))
+_ROOT = os.path.dirname(os.path.dirname(_HERE))          # src/analysis -> repository root
+DUMPS = os.path.join(_ROOT, "data", "dumps") if os.path.isdir(os.path.join(_ROOT, "data", "dumps")) else _HERE
+ARTIFACTS = os.path.join(_ROOT, "data", "artifacts")
+LEDGER = os.path.join(_ROOT, "ledger") if os.path.isdir(os.path.join(_ROOT, "ledger")) else _HERE
+BASE = _HERE
+
 out = {}
-for fn in sorted(os.listdir(BASE)):
+for fn in sorted(os.listdir(DUMPS)):
     if not fn.endswith(".txt") or fn.startswith("_dump"):
         continue
-    p = os.path.join(BASE, fn)
+    p = os.path.join(DUMPS, fn)
     raw = open(p, "rb").read()
     m = re.match(rb"((?:#[^\n]*\n)+)\n", raw)
     if not m:
@@ -33,7 +39,7 @@ for fn in sorted(os.listdir(BASE)):
         body_matches_header=(hashlib.sha256(body).hexdigest() == fields.get("body_sha256", "")),
         bytes=len(raw), blocks=len(heads), conditions=heads[:4], distinct_genes=len(genes))
 
-json.dump(out, open(os.path.join(BASE, "DUMPS_MANIFEST.json"), "w", encoding="utf-8"),
+json.dump(out, open(os.path.join(LEDGER, "DUMPS_MANIFEST.json"), "w", encoding="utf-8"),
           indent=1, ensure_ascii=False)
 ok = sum(1 for v in out.values() if v["body_matches_header"])
 print("dumps described: %d | body hash matches header: %d" % (len(out), ok))
