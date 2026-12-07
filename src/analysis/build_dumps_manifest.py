@@ -46,7 +46,7 @@ for fn in sorted(os.listdir(DUMPS)):
         body_matches_header=(hashlib.sha256(body).hexdigest() == fields.get("body_sha256", "")),
         bytes=len(raw), blocks=len(heads), conditions=heads[:4], distinct_genes=len(genes))
 
-json.dump(out, open(os.path.join(LEDGER, "DUMPS_MANIFEST.json"), "w", encoding="utf-8"),
+json.dump(out, open(os.path.join(LEDGER, "DUMPS_MANIFEST.json"), "w", encoding="utf-8", newline=chr(10)),
           indent=1, ensure_ascii=False)
 ok = sum(1 for v in out.values() if v["body_matches_header"])
 print("dumps described: %d | body hash matches header: %d" % (len(out), ok))

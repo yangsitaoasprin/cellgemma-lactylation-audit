@@ -234,7 +234,7 @@ if os.path.exists(_cge):
         "writer or eraser gene present in the up or down list", "1 run per prediction",
         "custom_geneset_eval.json", "verified-exact", "AARS1 does not appear in this subset")
 
-json.dump(rows, open(os.path.join(LEDGER, "DERIVED_NUMBERS.json"), "w", encoding="utf-8"),
+json.dump(rows, open(os.path.join(LEDGER, "DERIVED_NUMBERS.json"), "w", encoding="utf-8", newline=chr(10)),
           indent=1, ensure_ascii=False)
 md = ["# Number provenance ledger", "",
       "Rebuilt by `reproduce_all.py` from the raw dumps. Status: verified-exact |",
@@ -244,7 +244,7 @@ md = ["# Number provenance ledger", "",
 for r in rows:
     md.append("| %s | %s | %s | %s | %s | %s | %s |" % (r["section"], r["quantity"],
               str(r["value"]).replace("|", "/"), r["convention"], r["seeds"], r["source"], r["status"]))
-open(os.path.join(LEDGER, "NUMBER_PROVENANCE.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
+open(os.path.join(LEDGER, "NUMBER_PROVENANCE.md"), "w", encoding="utf-8", newline=chr(10)).write("\n".join(md) + "\n")
 
 from collections import Counter
 print("rows:", len(rows), dict(Counter(r["status"] for r in rows)))
