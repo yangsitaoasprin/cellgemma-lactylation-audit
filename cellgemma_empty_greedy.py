@@ -14,7 +14,9 @@ import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 MODEL_DIR = os.environ.get("CELLGEMMA_DIR", "/home/yang/models/cellgemma-e4b")
-SRC_DIR = "/mnt/d/pmodel/hybridkla_kla/sources"
+_LOCAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources")
+SRC_DIR = os.environ.get("CELLGEMMA_SRC", _LOCAL if os.path.isdir(_LOCAL)
+                        else "/mnt/d/pmodel/hybridkla_kla/sources")
 PREAMBLE = (
     "Infer the transcriptional shifts in the single-cell sample, using Source: as a reference, "
     "upon perturbation of the given target gene under the defined conditions. You are given the "

@@ -14,6 +14,11 @@ Reads the prediction dumps in this directory and writes, into `manuscript_en/`:
 - `DERIVED_NUMBERS.json` — the machine-readable ledger
 - `NUMBER_PROVENANCE.md` — the same ledger as a table
 
+Nothing outside this repository is needed for that command. Two further analyses want
+third-party files that are not redistributed here: drop `controls_sample.json` from
+`google/cellgemma-e4b` and a Hallmark GMT from MSigDB as `_h2023.gmt` into this directory and
+the remaining five rows verify too. `DATA_SOURCES.md` lists every input, its origin and its licence.
+
 Each row records the quantity, the value recomputed from the dump, the direction convention
 (UP-only for hit counts, UP-union-DOWN for Jaccard sets), the number of seeds, the source file
 and an evidential status:
@@ -53,6 +58,7 @@ values. `recompute_hallmark.py` reruns the comparison.
 ## Layout
 
 ```
+sources/*_source.json          the six constructed cell sentences (GEO accession in each file)
 panel12_reset_genes.txt        twelve-gene panel, three seeds, seed reset per gene
 panel_prompt_semantics.txt     description 2x2
 panel_slot_control.txt         symbol/STRING 2x2
