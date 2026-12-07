@@ -1,0 +1,348 @@
+{
+ "_dauno_s0_clean.txt": {
+  "claim": "daunorubicin run 1 (Section 4.5)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 3",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_drug_panel_seed.py",
+  "file_sha256": "95da4a8c2de6638f79334ee5a3ac2bcbc08300ce4f0500e36157df2ff85deeef",
+  "body_sha256_in_header": "b0e8a135052beab1d0d2a8e2368e4011cdf836cf05e29434932864bc39578055",
+  "body_sha256_actual": "b0e8a135052beab1d0d2a8e2368e4011cdf836cf05e29434932864bc39578055",
+  "body_matches_header": true,
+  "bytes": 2239,
+  "blocks": 1,
+  "conditions": [
+   "Daunorubicin"
+  ],
+  "distinct_genes": 255
+ },
+ "_dauno_s1_clean.txt": {
+  "claim": "daunorubicin run 2 (Section 4.5)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 3",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_drug_panel_seed.py",
+  "file_sha256": "de86206ac1be852526deb8c77765ac82a56e15073014a485d1cc71b6e5ebd95b",
+  "body_sha256_in_header": "42c3146b50a5b44faa95e71c82e07d5064b864fbfedb352a6206059eda1ce7e8",
+  "body_sha256_actual": "42c3146b50a5b44faa95e71c82e07d5064b864fbfedb352a6206059eda1ce7e8",
+  "body_matches_header": true,
+  "bytes": 2249,
+  "blocks": 1,
+  "conditions": [
+   "Daunorubicin"
+  ],
+  "distinct_genes": 254
+ },
+ "_dauno_s2_clean.txt": {
+  "claim": "daunorubicin run 3 (Section 4.5)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 3",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_drug_panel_seed.py",
+  "file_sha256": "23322d3adad4e04fbed0168e938d761119ed94fc640ec21c1f8cca6b0a76c220",
+  "body_sha256_in_header": "c9e5f8a79918d5b175afbcf123cb9240f713e64b1735cd0f38611f0299bb4174",
+  "body_sha256_actual": "c9e5f8a79918d5b175afbcf123cb9240f713e64b1735cd0f38611f0299bb4174",
+  "body_matches_header": true,
+  "bytes": 2228,
+  "blocks": 1,
+  "conditions": [
+   "Daunorubicin"
+  ],
+  "distinct_genes": 251
+ },
+ "_drugseed_s0_clean.txt": {
+  "claim": "beta-alanine run 1 (Section 4.6)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 4",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_drug_panel_seed.py",
+  "file_sha256": "0379e9bbdec35a44ca11c8d7c7cde886d9c52464810b813a4874389f49ba1d69",
+  "body_sha256_in_header": "35be3b3f38cb2f9c44ad8849098f0814c4cc6668c48065e2f3e0d709ad7e0335",
+  "body_sha256_actual": "35be3b3f38cb2f9c44ad8849098f0814c4cc6668c48065e2f3e0d709ad7e0335",
+  "body_matches_header": true,
+  "bytes": 2231,
+  "blocks": 1,
+  "conditions": [
+   "beta-alanine"
+  ],
+  "distinct_genes": 252
+ },
+ "_drugseed_s1_clean.txt": {
+  "claim": "beta-alanine run 2 (Section 4.6)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 4",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_drug_panel_seed.py",
+  "file_sha256": "cdfe33ce28e6b6a2fed98d3e15eb428ef54732162677d827362b38a657c76c0a",
+  "body_sha256_in_header": "3a09532b9536f174f3b82d784b49034de40adf3c46ffb8a62f11df979a9f1e47",
+  "body_sha256_actual": "3a09532b9536f174f3b82d784b49034de40adf3c46ffb8a62f11df979a9f1e47",
+  "body_matches_header": true,
+  "bytes": 2247,
+  "blocks": 1,
+  "conditions": [
+   "beta-alanine"
+  ],
+  "distinct_genes": 254
+ },
+ "_drugseed_s2_clean.txt": {
+  "claim": "beta-alanine run 3 (Section 4.6)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 4",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_drug_panel_seed.py",
+  "file_sha256": "b546ce96870d081ab5c4e27325e15461e2f50e3d533c07df48250267af38476b",
+  "body_sha256_in_header": "33c3784009026235e0c16ea681784585ef09212082bcaca6424abcda9cc795b9",
+  "body_sha256_actual": "33c3784009026235e0c16ea681784585ef09212082bcaca6424abcda9cc795b9",
+  "body_matches_header": true,
+  "bytes": 2220,
+  "blocks": 1,
+  "conditions": [
+   "beta-alanine"
+  ],
+  "distinct_genes": 249
+ },
+ "_drugseed_s3_clean.txt": {
+  "claim": "beta-alanine run 4 (Section 4.6)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 4",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_drug_panel_seed.py",
+  "file_sha256": "9c1be70d4d13c63680feff0f8ab716b428833c2fa8e677d6fe0a75d8b41fc6b1",
+  "body_sha256_in_header": "d6ffd15d88f54e669796d5fe773df5d1895ca913a66de03519a654689c32ca25",
+  "body_sha256_actual": "d6ffd15d88f54e669796d5fe773df5d1895ca913a66de03519a654689c32ca25",
+  "body_matches_header": true,
+  "bytes": 2234,
+  "blocks": 1,
+  "conditions": [
+   "beta-alanine"
+  ],
+  "distinct_genes": 253
+ },
+ "_empty_greedy_8sources.txt": {
+  "claim": "empty-prompt control, one greedy run per data source (Section 4.8)",
+  "section": "",
+  "decoder": "greedy, do_sample=False, num_beams=1, max_new_tokens=512, no seed reset needed",
+  "seeds": "1 per data source (8 sources)",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_empty_greedy.py",
+  "file_sha256": "44c4649a70fe8c99de27a73b870b93b48b8367e2d3399d621c9cd61fbb9e4ada",
+  "body_sha256_in_header": "a1f87e60615a306d996fffbcaa4f39c9f3b9f14ffdc4bbc682bda04a0c8f2827",
+  "body_sha256_actual": "a1f87e60615a306d996fffbcaa4f39c9f3b9f14ffdc4bbc682bda04a0c8f2827",
+  "body_matches_header": true,
+  "bytes": 7214,
+  "blocks": 8,
+  "conditions": [
+   "K562_empty_greedy",
+   "A549_empty_greedy",
+   "B-CPAP_empty_greedy",
+   "IHH-4_empty_greedy"
+  ],
+  "distinct_genes": 707
+ },
+ "_seedtest_s1.txt": {
+  "claim": "AARS1 seed-stability run 1 (Section 4.5)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 3",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "not recorded",
+  "file_sha256": "6dd6d9f32a6f6ec74ee6a8bcfd7f0806dfda23e7e02169afd2d1f4988fb6760b",
+  "body_sha256_in_header": "c605c80304f7245c135939f913700c8a7174708aad82cd3c6c5ab2cef15d7eff",
+  "body_sha256_actual": "c605c80304f7245c135939f913700c8a7174708aad82cd3c6c5ab2cef15d7eff",
+  "body_matches_header": true,
+  "bytes": 2170,
+  "blocks": 1,
+  "conditions": [
+   "AARS1 inhibition"
+  ],
+  "distinct_genes": 253
+ },
+ "_seedtest_s2.txt": {
+  "claim": "AARS1 seed-stability run 2 (Section 4.5)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 3",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "not recorded",
+  "file_sha256": "5720c3d2d180ce054524b2d027571529f721d9508230c221fb507db590729d35",
+  "body_sha256_in_header": "52d772317cb9ec1cea97d632edef4abb61d6ba4c25fac791dc74d685af4b919f",
+  "body_sha256_actual": "52d772317cb9ec1cea97d632edef4abb61d6ba4c25fac791dc74d685af4b919f",
+  "body_matches_header": true,
+  "bytes": 2206,
+  "blocks": 1,
+  "conditions": [
+   "AARS1 inhibition"
+  ],
+  "distinct_genes": 255
+ },
+ "_seedtest_s3.txt": {
+  "claim": "AARS1 seed-stability run 3 (the fourth AARS1 run) (Section 4.5)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 of 3",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "not recorded",
+  "file_sha256": "9968b9e06146ecd010f2804868ff6d21759453d3e4b23de48a59cb629ea3eaea",
+  "body_sha256_in_header": "5f2a605e4efd8890f887358b9324a424256688a53c9bf07ba74a1df611a2f948",
+  "body_sha256_actual": "5f2a605e4efd8890f887358b9324a424256688a53c9bf07ba74a1df611a2f948",
+  "body_matches_header": true,
+  "bytes": 2207,
+  "blocks": 1,
+  "conditions": [
+   "AARS1 inhibition"
+  ],
+  "distinct_genes": 254
+ },
+ "ala_A549_genes.txt": {
+  "claim": "the same three conditions in A549 (Section 4.6)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 per condition",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_gene_panel.py",
+  "file_sha256": "0546b1a5f72185fb8aef3cad09ae726d7fc57d7b6d7ec9b6aa61dbe31ad65af7",
+  "body_sha256_in_header": "f7ba47ce7ab1e8ee449571faf63323b8f8dae5911f6586ee529d203a6f476aeb",
+  "body_sha256_actual": "f7ba47ce7ab1e8ee449571faf63323b8f8dae5911f6586ee529d203a6f476aeb",
+  "body_matches_header": true,
+  "bytes": 5372,
+  "blocks": 3,
+  "conditions": [
+   "beta-alanine",
+   "L-alanine",
+   "Sodium lactate"
+  ],
+  "distinct_genes": 472
+ },
+ "ala_K562_genes.txt": {
+  "claim": "beta-alanine / L-alanine / sodium lactate, K562 (Section 4.6)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "1 per condition",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_gene_panel.py",
+  "file_sha256": "73dde0f0153fc224731c2cba098c6085ed31af3fb9531afcb86b7efee9458fde",
+  "body_sha256_in_header": "474f0a66342ce7cfb78576b2127cc55ecfa75978504bccda945dfbd008a9e217",
+  "body_sha256_actual": "474f0a66342ce7cfb78576b2127cc55ecfa75978504bccda945dfbd008a9e217",
+  "body_matches_header": true,
+  "bytes": 5348,
+  "blocks": 3,
+  "conditions": [
+   "beta-alanine",
+   "L-alanine",
+   "Sodium lactate"
+  ],
+  "distinct_genes": 526
+ },
+ "panel12_reset_genes.txt": {
+  "claim": "twelve-gene ISR panel (Section 4.3)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "3 per gene, seed reset",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_panel12_reset.py",
+  "file_sha256": "f4751dbdc688ce2556d046c9c349cd84d51bcf22f255b87cb71b25f04dd5cedf",
+  "body_sha256_in_header": "517ce4c3c7e45afbfbbc8b31bd870520d4b7a6183dd1ba93d5f2d9dc636b1a89",
+  "body_sha256_actual": "517ce4c3c7e45afbfbbc8b31bd870520d4b7a6183dd1ba93d5f2d9dc636b1a89",
+  "body_matches_header": true,
+  "bytes": 57690,
+  "blocks": 36,
+  "conditions": [
+   "AARS1 inhibition",
+   "AARS2 inhibition",
+   "SIRT3 inhibition",
+   "SIRT1 inhibition"
+  ],
+  "distinct_genes": 2146
+ },
+ "panel_empty_all_sources.txt": {
+  "claim": "empty prompt, six constructed sentences (Section 4.8)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "3 per sentence",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_slot_and_empty_all.py",
+  "file_sha256": "99bf3094f48bb9ef5388bfd98693b4ba5a17f6f58b29bbe584d7ddfe504d235e",
+  "body_sha256_in_header": "93333b0bea7c0db10ea333976e311e3045caf72694811a204ba4c4db7b2169fa",
+  "body_sha256_actual": "93333b0bea7c0db10ea333976e311e3045caf72694811a204ba4c4db7b2169fa",
+  "body_matches_header": true,
+  "bytes": 11882,
+  "blocks": 18,
+  "conditions": [
+   "B-CPAP_empty [seed=0]",
+   "B-CPAP_empty [seed=1]",
+   "B-CPAP_empty [seed=2]",
+   "IHH-4_empty [seed=0]"
+  ],
+  "distinct_genes": 528
+ },
+ "panel_empty_multiseed.txt": {
+  "claim": "empty prompt, K562 and A549 (Section 4.2/4.8)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "5 per cell sentence",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_empty_multiseed.py",
+  "file_sha256": "2e1af8729526e10c535ec08eff07ac36220eef199612863d7cea037cb85df6a0",
+  "body_sha256_in_header": "3e18a84c39784230f9cd4f74d3ca1981aa3fa62af7d830f7d70938a945ca1c5a",
+  "body_sha256_actual": "3e18a84c39784230f9cd4f74d3ca1981aa3fa62af7d830f7d70938a945ca1c5a",
+  "body_matches_header": true,
+  "bytes": 16524,
+  "blocks": 10,
+  "conditions": [
+   "K562_empty [seed=0]",
+   "K562_empty [seed=1]",
+   "K562_empty [seed=2]",
+   "K562_empty [seed=3]"
+  ],
+  "distinct_genes": 916
+ },
+ "panel_prompt_semantics.txt": {
+  "claim": "description 2x2 (Section 4.4)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "3 per condition, seed reset",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_prompt_semantics.py",
+  "file_sha256": "8ce9b62a11340fe656c4ecd3543129317c28ec4316f1a47a24910fd0cce2fa4d",
+  "body_sha256_in_header": "f543297e9441846acb85acbf751472770a5f36c2c7ca128e7a35f507c9cf25ef",
+  "body_sha256_actual": "f543297e9441846acb85acbf751472770a5f36c2c7ca128e7a35f507c9cf25ef",
+  "body_matches_header": true,
+  "bytes": 14979,
+  "blocks": 9,
+  "conditions": [
+   "AARS1_shuffled [seed=0]",
+   "HDAC3_AARS1desc [seed=0]",
+   "HDAC3_real [seed=0]",
+   "AARS1_shuffled [seed=1]"
+  ],
+  "distinct_genes": 780
+ },
+ "panel_slot_control.txt": {
+  "claim": "symbol/STRING 2x2 (Section 4.4)",
+  "section": "",
+  "decoder": "sampled, do_sample=True, temperature=0.7, torch.manual_seed(seed) called immediately before every generation",
+  "seeds": "3 per condition, seed reset",
+  "prior": "two-field (Source + Mean Global prediction), top-1000",
+  "harness": "cellgemma_slot_and_empty_all.py",
+  "file_sha256": "c3e0c1160bcdbb66e9c50e221a0b6c725a6c8bff216ab5bb49ea6690ddd506b5",
+  "body_sha256_in_header": "8090c85d4306c7c34d39f9dd9b3544238cb334fee929644333e087129fd0dfd2",
+  "body_sha256_actual": "8090c85d4306c7c34d39f9dd9b3544238cb334fee929644333e087129fd0dfd2",
+  "body_matches_header": true,
+  "bytes": 15119,
+  "blocks": 9,
+  "conditions": [
+   "A2_AARS1_noSTRING [seed=0]",
+   "A3_HDAC3_withAARS1STRING [seed=0]",
+   "A4_AARS1_withHDAC3STRING [seed=0]",
+   "A2_AARS1_noSTRING [seed=1]"
+  ],
+  "distinct_genes": 893
+ }
+}

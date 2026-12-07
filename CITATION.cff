@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this deposit, cite the article and this archive."
+title: "Baseline, not knockdown: a controlled audit of lactylation reporting in CellGemma, a released cellular foundation model"
+abstract: >-
+  Prediction dumps, analysis artifacts, figure code and a one-command provenance
+  ledger for an audit of what CellGemma reports about lysine lactylation. Every
+  number printed in the manuscript is recomputed by reproduce_all.py from the
+  files in this archive, and NUMBER_PROVENANCE.md records the direction
+  convention, the seed count and the source file for each one.
+authors:
+  - family-names: Yang
+    given-names: Sitao
+    affiliation: "School of Pharmaceutical Sciences, Dali University; Dali Bai Autonomous Prefecture People's Hospital"
+    orcid: ""
+  - family-names: Chen
+    given-names: Jinhu
+  - family-names: Wang
+    given-names: Lin
+  - family-names: Liu
+    given-names: Heng
+version: "1.0.0"
+date-released: "2026-12-08"
+license: CC-BY-4.0
+repository-code: "https://github.com/yangsitaoasprin/cellgemma-lactylation-audit"
+keywords:
+  - cellular foundation model
+  - CellGemma
+  - lactylation
+  - reproducibility
+  - provenance

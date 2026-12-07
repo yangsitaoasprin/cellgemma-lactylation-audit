@@ -1,0 +1,22 @@
+# third-party, not redistributed: download from Google DeepMind (google/cellgemma-e4b)
+controls_sample.json
+kg_sentences.json
+cellgemma-report.pdf
+*.safetensors
+decoders/
+
+# third-party gene sets: obtain from MSigDB
+_h.all.gmt
+_h2023.gmt
+
+# working material
+_dump_backup/
+__pycache__/
+*.pyc
+_pre_*.md
+_damaged_backup.md
+_epmc.json
+_pm.json
+_hf.json
+figures_en/*.png
+figures_en/*.pdf

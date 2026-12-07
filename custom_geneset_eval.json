@@ -1,0 +1,19 @@
+{
+  "self_kd_hits": 0,
+  "self_kd_total": 10,
+  "isr_touch_summary": {
+    "n_pred": 94,
+    "n_zero": 76,
+    "genes_touched": [
+      "CREBBP",
+      "EP300",
+      "HDAC2",
+      "HDAC3",
+      "HDAC6",
+      "HDAC8",
+      "KAT6B",
+      "KAT8",
+      "SIRT1"
+    ]
+  }
+}

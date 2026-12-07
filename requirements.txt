@@ -1,0 +1,7 @@
+# reproduce_all.py and build_dumps_manifest.py need nothing beyond the standard library.
+# The Hallmark recomputation additionally needs:
+scipy>=1.10
+# Rebuilding the figures additionally needs:
+matplotlib>=3.7
+numpy>=1.24
+pypdf>=3.9

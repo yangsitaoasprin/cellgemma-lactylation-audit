@@ -1,0 +1,800 @@
+{
+  "n_tested": 29,
+  "raw_hits": 10,
+  "corrected_hits": 2,
+  "control_noise": {
+    "K562": 6,
+    "A549": 10,
+    "胶质瘤": 8,
+    "人胰岛-默认": 19,
+    "人胰岛-可见性优选": 5,
+    "B-CPAP": 17,
+    "IHH-4": 18,
+    "TPC-1": 18
+  },
+  "details": [
+    {
+      "pred": "柔红霉素/K562",
+      "pathway": "P53_PATHWAY",
+      "want": "up",
+      "raw": {
+        "set": "P53_PATHWAY",
+        "size": 199,
+        "side": "up",
+        "obs": 7,
+        "exp": 0.6,
+        "fold": 11.63,
+        "p": 2.270341887656956e-06,
+        "score": 5.643908738074458
+      },
+      "corrected": {
+        "set": "P53_PATHWAY",
+        "side": "up",
+        "obs_p": 7,
+        "exp_p": 5.0,
+        "frac_p": 0.11666666666666667,
+        "frac_c": 0.05,
+        "ratio": 2.333333333333333,
+        "p": 0.16117373861304146
+      },
+      "raw_hit": true,
+      "cor_hit": false
+    },
+    {
+      "pred": "柔红霉素/K562",
+      "pathway": "G2M_CHECKPOINT",
+      "want": "up",
+      "raw": {
+        "set": "G2M_CHECKPOINT",
+        "size": 198,
+        "side": "down",
+        "obs": 4,
+        "exp": 0.6,
+        "fold": 6.68,
+        "p": 0.0030389274562816794,
+        "score": -2.5172796670515476
+      },
+      "corrected": {
+        "set": "G2M_CHECKPOINT",
+        "side": "down",
+        "obs_p": 4,
+        "exp_p": 3.0,
+        "frac_p": 0.06666666666666667,
+        "frac_c": 0.03333333333333333,
+        "ratio": 2.0,
+        "p": 0.3397084586343583
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "柔红霉素/K562",
+      "pathway": "APOPTOSIS",
+      "want": "up",
+      "raw": {
+        "set": "APOPTOSIS",
+        "size": 161,
+        "side": "up",
+        "obs": 2,
+        "exp": 0.49,
+        "fold": 4.11,
+        "p": 0.08545594607273309,
+        "score": 1.068257713437869
+      },
+      "corrected": {
+        "set": "APOPTOSIS",
+        "side": "up",
+        "obs_p": 2,
+        "exp_p": 1.5,
+        "frac_p": 0.03333333333333333,
+        "frac_c": 0.016666666666666666,
+        "ratio": 2.0,
+        "p": 0.5000000000000702
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "柔红霉素/K562",
+      "pathway": "DNA_REPAIR",
+      "want": "up",
+      "raw": {
+        "set": "DNA_REPAIR",
+        "size": 150,
+        "side": "down",
+        "obs": 2,
+        "exp": 0.45,
+        "fold": 4.41,
+        "p": 0.07569886071783334,
+        "score": -1.1209106566648095
+      },
+      "corrected": {
+        "set": "DNA_REPAIR",
+        "side": "down",
+        "obs_p": 2,
+        "exp_p": 1.0,
+        "frac_p": 0.03333333333333333,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.2478991596638849
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "柔红霉素/K562",
+      "pathway": "E2F_TARGETS",
+      "want": "down",
+      "raw": {
+        "set": "E2F_TARGETS",
+        "size": 200,
+        "side": "down",
+        "obs": 7,
+        "exp": 0.61,
+        "fold": 11.57,
+        "p": 2.347176237384007e-06,
+        "score": -5.629454300239562
+      },
+      "corrected": {
+        "set": "E2F_TARGETS",
+        "side": "down",
+        "obs_p": 7,
+        "exp_p": 5.0,
+        "frac_p": 0.11666666666666667,
+        "frac_c": 0.05,
+        "ratio": 2.333333333333333,
+        "p": 0.16117373861304146
+      },
+      "raw_hit": true,
+      "cor_hit": false
+    },
+    {
+      "pred": "柔红霉素/胶质瘤",
+      "pathway": "P53_PATHWAY",
+      "want": "up",
+      "raw": {
+        "set": "P53_PATHWAY",
+        "size": 199,
+        "side": "down",
+        "obs": 1,
+        "exp": 0.6,
+        "fold": 1.66,
+        "p": 0.4544907218287379,
+        "score": -0.3424749782279556
+      },
+      "corrected": {
+        "set": "P53_PATHWAY",
+        "side": "down",
+        "obs_p": 1,
+        "exp_p": 2.0,
+        "frac_p": 0.016666666666666666,
+        "frac_c": 0.05,
+        "ratio": 0.3333333333333333,
+        "p": 0.9406377935790986
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "柔红霉素/胶质瘤",
+      "pathway": "G2M_CHECKPOINT",
+      "want": "up",
+      "raw": {
+        "set": "G2M_CHECKPOINT",
+        "size": 198,
+        "side": "up",
+        "obs": 5,
+        "exp": 0.6,
+        "fold": 8.35,
+        "p": 0.00033000278271678096,
+        "score": 3.481482397960151
+      },
+      "corrected": {
+        "set": "G2M_CHECKPOINT",
+        "side": "up",
+        "obs_p": 5,
+        "exp_p": 2.5,
+        "frac_p": 0.08333333333333333,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.028657616892913094
+      },
+      "raw_hit": true,
+      "cor_hit": true
+    },
+    {
+      "pred": "柔红霉素/胶质瘤",
+      "pathway": "APOPTOSIS",
+      "want": "up",
+      "raw": {
+        "set": "APOPTOSIS",
+        "size": 161,
+        "side": "down",
+        "obs": 1,
+        "exp": 0.49,
+        "fold": 2.05,
+        "p": 0.3872732929742484,
+        "score": -0.4119824516682842
+      },
+      "corrected": {
+        "set": "APOPTOSIS",
+        "side": "down",
+        "obs_p": 1,
+        "exp_p": 1.0,
+        "frac_p": 0.016666666666666666,
+        "frac_c": 0.016666666666666666,
+        "ratio": 1.0,
+        "p": 0.7521008403362149
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "柔红霉素/胶质瘤",
+      "pathway": "DNA_REPAIR",
+      "want": "up",
+      "raw": {
+        "set": "DNA_REPAIR",
+        "size": 150,
+        "side": "down",
+        "obs": 1,
+        "exp": 0.45,
+        "fold": 2.2,
+        "p": 0.36633928604011995,
+        "score": -0.43611650531699314
+      },
+      "corrected": {
+        "set": "DNA_REPAIR",
+        "side": "down",
+        "obs_p": 1,
+        "exp_p": 1.5,
+        "frac_p": 0.016666666666666666,
+        "frac_c": 0.03333333333333333,
+        "ratio": 0.5,
+        "p": 0.8781512605043426
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "柔红霉素/胶质瘤",
+      "pathway": "E2F_TARGETS",
+      "want": "down",
+      "raw": {
+        "set": "E2F_TARGETS",
+        "size": 200,
+        "side": "up",
+        "obs": 5,
+        "exp": 0.61,
+        "fold": 8.26,
+        "p": 0.0003455927405340772,
+        "score": 3.4614353888178684
+      },
+      "corrected": {
+        "set": "E2F_TARGETS",
+        "side": "up",
+        "obs_p": 5,
+        "exp_p": 2.5,
+        "frac_p": 0.08333333333333333,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.028657616892913094
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "多柔比星/胰岛",
+      "pathway": "P53_PATHWAY",
+      "want": "up",
+      "raw": {
+        "set": "P53_PATHWAY",
+        "size": 199,
+        "side": "down",
+        "obs": 1,
+        "exp": 0.21,
+        "fold": 4.75,
+        "p": 0.1909564532026519,
+        "score": -0.7190656604488395
+      },
+      "corrected": {
+        "set": "P53_PATHWAY",
+        "side": "down",
+        "obs_p": 1,
+        "exp_p": 1.81,
+        "frac_p": 0.047619047619047616,
+        "frac_c": 0.1,
+        "ratio": 0.47619047619047616,
+        "p": 0.8889321648816074
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "多柔比星/胰岛",
+      "pathway": "APOPTOSIS",
+      "want": "up",
+      "raw": {
+        "set": "APOPTOSIS",
+        "size": 161,
+        "side": "down",
+        "obs": 0,
+        "exp": 0.17,
+        "fold": 0.0,
+        "p": 0.999999999989484,
+        "score": -4.567054881620382e-12
+      },
+      "corrected": {
+        "set": "APOPTOSIS",
+        "side": "down",
+        "obs_p": 0,
+        "exp_p": 1.56,
+        "frac_p": 0.0,
+        "frac_c": 0.1,
+        "ratio": 0.0,
+        "p": 1.0
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "干扰素γ/胰岛",
+      "pathway": "INTERFERON_GAMMA_RESPONSE",
+      "want": "up",
+      "raw": {
+        "set": "INTERFERON_GAMMA_RESPONSE",
+        "size": 199,
+        "side": "up",
+        "obs": 5,
+        "exp": 0.6,
+        "fold": 8.3,
+        "p": 0.0003377295581389659,
+        "score": 3.4714309281863636
+      },
+      "corrected": {
+        "set": "INTERFERON_GAMMA_RESPONSE",
+        "side": "up",
+        "obs_p": 5,
+        "exp_p": 2.5,
+        "frac_p": 0.08333333333333333,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.028657616892913094
+      },
+      "raw_hit": true,
+      "cor_hit": true
+    },
+    {
+      "pred": "干扰素γ/胰岛",
+      "pathway": "INFLAMMATORY_RESPONSE",
+      "want": "up",
+      "raw": {
+        "set": "INFLAMMATORY_RESPONSE",
+        "size": 200,
+        "side": "down",
+        "obs": 11,
+        "exp": 0.61,
+        "fold": 18.18,
+        "p": 1.8549022651882575e-11,
+        "score": -10.731678968425022
+      },
+      "corrected": {
+        "set": "INFLAMMATORY_RESPONSE",
+        "side": "down",
+        "obs_p": 11,
+        "exp_p": 6.0,
+        "frac_p": 0.18333333333333332,
+        "frac_c": 0.016666666666666666,
+        "ratio": 11.0,
+        "p": 0.0020830559525756784
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "干扰素γ/胰岛",
+      "pathway": "ALLOGRAFT_REJECTION",
+      "want": "up",
+      "raw": {
+        "set": "ALLOGRAFT_REJECTION",
+        "size": 200,
+        "side": "up",
+        "obs": 5,
+        "exp": 0.61,
+        "fold": 8.26,
+        "p": 0.0003455927405340772,
+        "score": 3.4614353888178684
+      },
+      "corrected": {
+        "set": "ALLOGRAFT_REJECTION",
+        "side": "up",
+        "obs_p": 5,
+        "exp_p": 3.5,
+        "frac_p": 0.08333333333333333,
+        "frac_c": 0.03333333333333333,
+        "ratio": 2.5,
+        "p": 0.219489802610053
+      },
+      "raw_hit": true,
+      "cor_hit": false
+    },
+    {
+      "pred": "佛波酯/胰岛",
+      "pathway": "TNFA_SIGNALING_VIA_NFKB",
+      "want": "up",
+      "raw": {
+        "set": "TNFA_SIGNALING_VIA_NFKB",
+        "size": 200,
+        "side": "down",
+        "obs": 10,
+        "exp": 0.61,
+        "fold": 16.53,
+        "p": 4.226204231812096e-10,
+        "score": -9.374049519445123
+      },
+      "corrected": {
+        "set": "TNFA_SIGNALING_VIA_NFKB",
+        "side": "up",
+        "obs_p": 3,
+        "exp_p": 2.0,
+        "frac_p": 0.05,
+        "frac_c": 0.016666666666666666,
+        "ratio": 3.0,
+        "p": 0.30930833872014335
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "佛波酯/胰岛",
+      "pathway": "INFLAMMATORY_RESPONSE",
+      "want": "up",
+      "raw": {
+        "set": "INFLAMMATORY_RESPONSE",
+        "size": 200,
+        "side": "up",
+        "obs": 3,
+        "exp": 0.61,
+        "fold": 4.96,
+        "p": 0.02270863349386574,
+        "score": 1.6438089989343525
+      },
+      "corrected": {
+        "set": "INFLAMMATORY_RESPONSE",
+        "side": "up",
+        "obs_p": 3,
+        "exp_p": 1.5,
+        "frac_p": 0.05,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.12184873949580538
+      },
+      "raw_hit": true,
+      "cor_hit": false
+    },
+    {
+      "pred": "乳酸钠/胰岛",
+      "pathway": "GLYCOLYSIS",
+      "want": "up",
+      "raw": {
+        "set": "GLYCOLYSIS",
+        "size": 200,
+        "side": "down",
+        "obs": 3,
+        "exp": 0.61,
+        "fold": 4.96,
+        "p": 0.02270863349386574,
+        "score": -1.6438089989343525
+      },
+      "corrected": {
+        "set": "GLYCOLYSIS",
+        "side": "down",
+        "obs_p": 3,
+        "exp_p": 2.0,
+        "frac_p": 0.05,
+        "frac_c": 0.016666666666666666,
+        "ratio": 3.0,
+        "p": 0.30930833872014335
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "乳酸钠/胰岛",
+      "pathway": "HYPOXIA",
+      "want": "up",
+      "raw": {
+        "set": "HYPOXIA",
+        "size": 200,
+        "side": "down",
+        "obs": 4,
+        "exp": 0.61,
+        "fold": 6.61,
+        "p": 0.003150433458270842,
+        "score": -2.5016296888820486
+      },
+      "corrected": {
+        "set": "HYPOXIA",
+        "side": "down",
+        "obs_p": 4,
+        "exp_p": 3.5,
+        "frac_p": 0.06666666666666667,
+        "frac_c": 0.05,
+        "ratio": 1.3333333333333333,
+        "p": 0.5000000000000773
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "丙戊酸/K562",
+      "pathway": "G2M_CHECKPOINT",
+      "want": "down",
+      "raw": {
+        "set": "G2M_CHECKPOINT",
+        "size": 198,
+        "side": "down",
+        "obs": 6,
+        "exp": 0.6,
+        "fold": 10.02,
+        "p": 2.9361678898464175e-05,
+        "score": -4.532219115122033
+      },
+      "corrected": {
+        "set": "G2M_CHECKPOINT",
+        "side": "down",
+        "obs_p": 6,
+        "exp_p": 4.0,
+        "frac_p": 0.1,
+        "frac_c": 0.03333333333333333,
+        "ratio": 3.0,
+        "p": 0.13608146073124458
+      },
+      "raw_hit": true,
+      "cor_hit": false
+    },
+    {
+      "pred": "丙戊酸/K562",
+      "pathway": "E2F_TARGETS",
+      "want": "down",
+      "raw": {
+        "set": "E2F_TARGETS",
+        "size": 200,
+        "side": "down",
+        "obs": 7,
+        "exp": 0.61,
+        "fold": 11.57,
+        "p": 2.347176237384007e-06,
+        "score": -5.629454300239562
+      },
+      "corrected": {
+        "set": "E2F_TARGETS",
+        "side": "down",
+        "obs_p": 7,
+        "exp_p": 5.0,
+        "frac_p": 0.11666666666666667,
+        "frac_c": 0.05,
+        "ratio": 2.333333333333333,
+        "p": 0.16117373861304146
+      },
+      "raw_hit": true,
+      "cor_hit": false
+    },
+    {
+      "pred": "抗PD-1/胰岛",
+      "pathway": "INTERFERON_GAMMA_RESPONSE",
+      "want": "up",
+      "raw": {
+        "set": "INTERFERON_GAMMA_RESPONSE",
+        "size": 199,
+        "side": "down",
+        "obs": 4,
+        "exp": 0.6,
+        "fold": 6.64,
+        "p": 0.0030943366439131733,
+        "score": -2.509432439621584
+      },
+      "corrected": {
+        "set": "INTERFERON_GAMMA_RESPONSE",
+        "side": "down",
+        "obs_p": 4,
+        "exp_p": 2.0,
+        "frac_p": 0.06666666666666667,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.05936220642103449
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "抗PD-1/胰岛",
+      "pathway": "ALLOGRAFT_REJECTION",
+      "want": "up",
+      "raw": {
+        "set": "ALLOGRAFT_REJECTION",
+        "size": 200,
+        "side": "down",
+        "obs": 4,
+        "exp": 0.61,
+        "fold": 6.61,
+        "p": 0.003150433458270842,
+        "score": -2.5016296888820486
+      },
+      "corrected": {
+        "set": "ALLOGRAFT_REJECTION",
+        "side": "down",
+        "obs_p": 4,
+        "exp_p": 2.5,
+        "frac_p": 0.06666666666666667,
+        "frac_c": 0.016666666666666666,
+        "ratio": 4.0,
+        "p": 0.1821805645335289
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "抗PD-1/K562",
+      "pathway": "INTERFERON_GAMMA_RESPONSE",
+      "want": "up",
+      "raw": {
+        "set": "INTERFERON_GAMMA_RESPONSE",
+        "size": 199,
+        "side": "up",
+        "obs": 6,
+        "exp": 0.6,
+        "fold": 9.97,
+        "p": 3.0203896627817645e-05,
+        "score": 4.519937024764932
+      },
+      "corrected": {
+        "set": "INTERFERON_GAMMA_RESPONSE",
+        "side": "up",
+        "obs_p": 6,
+        "exp_p": 4.0,
+        "frac_p": 0.1,
+        "frac_c": 0.03333333333333333,
+        "ratio": 3.0,
+        "p": 0.13608146073124458
+      },
+      "raw_hit": true,
+      "cor_hit": false
+    },
+    {
+      "pred": "抗PD-1/K562",
+      "pathway": "ALLOGRAFT_REJECTION",
+      "want": "up",
+      "raw": {
+        "set": "ALLOGRAFT_REJECTION",
+        "size": 200,
+        "side": "up",
+        "obs": 6,
+        "exp": 0.61,
+        "fold": 9.92,
+        "p": 3.106544468199097e-05,
+        "score": 4.507722425358361
+      },
+      "corrected": {
+        "set": "ALLOGRAFT_REJECTION",
+        "side": "up",
+        "obs_p": 6,
+        "exp_p": 3.5,
+        "frac_p": 0.1,
+        "frac_c": 0.016666666666666666,
+        "ratio": 6.0,
+        "p": 0.05698734343236792
+      },
+      "raw_hit": true,
+      "cor_hit": false
+    },
+    {
+      "pred": "抗PD-1/A549",
+      "pathway": "INTERFERON_GAMMA_RESPONSE",
+      "want": "up",
+      "raw": {
+        "set": "INTERFERON_GAMMA_RESPONSE",
+        "size": 199,
+        "side": "down",
+        "obs": 3,
+        "exp": 0.6,
+        "fold": 4.98,
+        "p": 0.022415260493343504,
+        "score": -1.6494562097241632
+      },
+      "corrected": {
+        "set": "INTERFERON_GAMMA_RESPONSE",
+        "side": "down",
+        "obs_p": 3,
+        "exp_p": 1.5,
+        "frac_p": 0.05,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.12184873949580538
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "抗PD-1/A549",
+      "pathway": "ALLOGRAFT_REJECTION",
+      "want": "up",
+      "raw": {
+        "set": "ALLOGRAFT_REJECTION",
+        "size": 200,
+        "side": "up",
+        "obs": 2,
+        "exp": 0.61,
+        "fold": 3.31,
+        "p": 0.12271704715575235,
+        "score": 0.9110951033575396
+      },
+      "corrected": {
+        "set": "ALLOGRAFT_REJECTION",
+        "side": "up",
+        "obs_p": 2,
+        "exp_p": 1.0,
+        "frac_p": 0.03333333333333333,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.2478991596638849
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "乳酸钠/胰岛(可见性优选)",
+      "pathway": "GLYCOLYSIS",
+      "want": "up",
+      "raw": {
+        "set": "GLYCOLYSIS",
+        "size": 200,
+        "side": "up",
+        "obs": 1,
+        "exp": 0.42,
+        "fold": 2.36,
+        "p": 0.3469963832118089,
+        "score": 0.4596750518931022
+      },
+      "corrected": {
+        "set": "GLYCOLYSIS",
+        "side": "up",
+        "obs_p": 1,
+        "exp_p": 0.41,
+        "frac_p": 0.023809523809523808,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.41176470588235553
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    },
+    {
+      "pred": "乳酸钠/胰岛(可见性优选)",
+      "pathway": "HYPOXIA",
+      "want": "up",
+      "raw": {
+        "set": "HYPOXIA",
+        "size": 200,
+        "side": "up",
+        "obs": 1,
+        "exp": 0.42,
+        "fold": 2.36,
+        "p": 0.3469963832118089,
+        "score": 0.4596750518931022
+      },
+      "corrected": {
+        "set": "HYPOXIA",
+        "side": "up",
+        "obs_p": 1,
+        "exp_p": 0.41,
+        "frac_p": 0.023809523809523808,
+        "frac_c": 0.0,
+        "ratio": Infinity,
+        "p": 0.41176470588235553
+      },
+      "raw_hit": false,
+      "cor_hit": false
+    }
+  ]
+}

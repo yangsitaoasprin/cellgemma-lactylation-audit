@@ -1,0 +1,9 @@
+LICENSE-DATA (CC BY 4.0)
+
+The prediction dumps (*.txt), the analysis artifacts (*.json), the provenance
+ledger (NUMBER_PROVENANCE.md) and the manuscript in this repository are released
+under the Creative Commons Attribution 4.0 International licence:
+https://creativecommons.org/licenses/by/4.0/
+
+They may be reused with attribution to the article above. The third-party files
+listed in .gitignore are not redistributed here.
