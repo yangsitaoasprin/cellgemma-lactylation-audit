@@ -1,7 +1,7 @@
 # Deploying CellGemma and regenerating a prediction
 
-Everything below was measured on the machine that produced this deposit (Windows 11 + WSL2
-Ubuntu 24.04, one RTX 5090 Laptop GPU with 24 GB, conda environment `cellgemma`). Numbers in
+Everything below was measured on the machine that produced this deposit (a Linux
+workstation with CUDA 12.8, one RTX 5090 GPU with 24 GB, conda environment `cellgemma`). Numbers in
 italics are from that machine's logs, not estimates.
 
 ## 1. What you are downloading
@@ -50,16 +50,9 @@ that ran without errors here.
 huggingface-cli download google/cellgemma-e4b --local-dir ~/models/cellgemma-e4b
 ```
 
-From mainland China the direct endpoint is often slow or blocked; use the mirror and retry:
-
-```bash
-export HF_ENDPOINT=https://hf-mirror.com
-huggingface-cli download google/cellgemma-e4b --local-dir ~/models/cellgemma-e4b
-```
-
-*The mirror returned `429 Too Many Requests` on the first attempts; resuming the same command
-until the tree is complete worked.* Verify before running anything: the directory should hold
-three `.safetensors` shards, `controls_sample.json`, `kg_sentences.json` and `decoders/`.
+The download is 15 GB and can be interrupted. Re-running the same command resumes it; the tree
+is complete when the directory holds three `.safetensors` shards, `controls_sample.json`,
+`kg_sentences.json` and `decoders/`.
 
 ## 5. Point the scripts at the model
 

@@ -16,7 +16,7 @@ belong to someone else; both are free to obtain, and the script names whichever 
 | `data/artifacts/custom_genesets.py` | the eleven hand-built lactylation and histone gene sets | written for this study |
 | `data/artifacts/empty_controls.json` | the eight empty-prompt gene lists behind the Section 4.8 figures | the same analysis |
 | `data/artifacts/pathway_eval.json` | per-prediction pathway results for the 96-prediction subset | the same analysis |
-| `docs/通路级结论补空对照与修正_20261206.md` | the per-prediction table whose thirteen rows sum to 35/585 | written for this study |
+| `docs/pathway_per_prediction_20261206.md` | the per-prediction table whose thirteen rows sum to 35/585 | written for this study |
 
 K562 and A549 are not constructed here: they come from the released sample file below. The GEO
 accessions behind the six constructed sentences are recorded inside each file.

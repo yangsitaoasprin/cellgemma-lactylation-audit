@@ -1,3 +1,18 @@
+# Per-prediction pathway counts behind the 35/585 figure
+
+**What this file is.** Section 4.8 of the manuscript reports that, over all 585
+(prediction, pathway) pairs, 6.0% are significantly higher than their own empty-prompt control,
+against a nominal 5.0%. This is the table those numbers come from: thirteen predictions, each
+tested against its own empty control on 45 Hallmark pathways, so 13 x 45 = 585 pairs. The
+thirteen counts in the right-hand column sum to 35, which is the numerator.
+
+**Reading the table.** Column 2 is the number of significant pathways for that prediction, column 3
+the same as a percentage of the pathways tested, and columns 4-5 the strongest p and its set.
+
+The original working note is in Chinese and follows below; the table itself is language-neutral.
+
+---
+
 # 为通路级结论补空对照：结论修正
 
 **日期**：2026-12-06

@@ -170,7 +170,7 @@ if not os.path.exists(os.path.join(BASE, "controls_sample.json")):
         add(_sec, _q, _v, "as printed in the manuscript", "n/a",
             "THIRD-PARTY FILE ABSENT", "not-verified", _why)
 
-_rep = _find("通路级结论补空对照与修正_20261206.md", os.path.join(BASE, "docs"), BASE)
+_rep = _find("pathway_per_prediction_20261206.md", os.path.join(BASE, "docs"), BASE)
 if os.path.exists(_rep):
     _t = open(_rep, encoding="utf-8").read()
     _rows = [(n.strip(), int(a)) for n, a, _ in
@@ -181,7 +181,7 @@ if os.path.exists(_rep):
     add("4.8", "pooled significant (prediction, pathway) pairs",
         "%d of %d = %.1f%%" % (_sig, _n_pred * 45, 100.0 * _sig / (_n_pred * 45)),
         "each prediction tested against its own empty control, 45 pathways per prediction",
-        "1 run per prediction", "通路级结论补空对照与修正_20261206.md (per-prediction table)",
+        "1 run per prediction", "docs/pathway_per_prediction_20261206.md (per-prediction table)",
         "verified-exact", "the per-prediction rows sum to the printed total; 5.0% is the nominal rate")
 
 _ec = _find("empty_controls.json", ARTIFACTS)

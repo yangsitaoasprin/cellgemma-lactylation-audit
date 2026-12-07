@@ -505,7 +505,7 @@
   "value": "35 of 585 = 6.0%",
   "convention": "each prediction tested against its own empty control, 45 pathways per prediction",
   "seeds": "1 run per prediction",
-  "source": "通路级结论补空对照与修正_20261206.md (per-prediction table)",
+  "source": "docs/pathway_per_prediction_20261206.md (per-prediction table)",
   "status": "verified-exact",
   "note": "the per-prediction rows sum to the printed total; 5.0% is the nominal rate"
  },
