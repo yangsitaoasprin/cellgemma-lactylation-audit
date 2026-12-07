@@ -30,7 +30,11 @@ accessions behind the six constructed sentences are recorded inside each file.
 | `decoders/<dataset>/mean_delta_global.json` | same repository, `decoders/` tree | same |
 | `_h2023.gmt` (any Hallmark GMT) | MSigDB, `h.all.v2023.2.Hs.symbols.gmt` | free for academic use, registration required |
 
-Put them at the repository root. With `controls_sample.json` present, three ledger rows become
+**How to download the model, install it and run it is written out step by step in
+`docs/DEPLOYMENT.md`**, with the VRAM, timing and version numbers measured on the machine that
+produced this deposit.
+
+Put the files at the repository root. With `controls_sample.json` present, three ledger rows become
 `verified-exact` (the 19,831-gene background, the K562 visibility count, and the strongest
 empty-prompt p); with the Hallmark GMT present as `_h2023.gmt`, two more follow (the side-summed
 counts and the Section 4.8 comparison).

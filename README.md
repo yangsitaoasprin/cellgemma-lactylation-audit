@@ -70,6 +70,10 @@ ledger/                          the generated ledger and the dump manifest
 
 ## Regenerating a prediction
 
+`docs/DEPLOYMENT.md` covers the whole path: what the model ships, how to download it (including
+the mirror route and its rate limit), the software versions that were tested, how to install and
+smoke-test it, and the pitfalls that cost time here.
+
 The generation scripts need the released weights (15.6 GB) and a GPU. They read `MODEL_DIR`
 (default `/home/yang/models/cellgemma-e4b`, override with `CELLGEMMA_DIR`) and the sentences in
 `data/sources/` (override with `CELLGEMMA_SRC`). Every dump they write opens with a header that
