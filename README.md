@@ -16,7 +16,7 @@ CellGemma, a released cellular foundation model*.
 python reproduce_all.py
 ```
 
-Reads the prediction dumps in this directory and writes, into `manuscript_en/`:
+Reads the prediction dumps in this directory and writes, into this directory:
 
 - `DERIVED_NUMBERS.json` — the machine-readable ledger
 - `NUMBER_PROVENANCE.md` — the same ledger as a table
