@@ -1,5 +1,12 @@
 # CellGemma lactylation audit — reproduction package
 
+Deposit for the manuscript *Baseline, not knockdown: a controlled audit of lactylation
+reporting in CellGemma, a released cellular foundation model*.
+
+Repository: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
+Licence: MIT for code, CC BY 4.0 for the dumps and the manuscript (`LICENSE`, `LICENSE-DATA`).
+Inputs and their origins: `DATA_SOURCES.md`.
+
 Data and code for *Baseline, not knockdown: a controlled audit of lactylation reporting in
 CellGemma, a released cellular foundation model*.
 

@@ -10,7 +10,7 @@ The second is a set of three measurement rules: counts are truncated by the toke
 
 This is an evaluation study rather than a tool release: one model, public data, every control and script reported, and the limits of each claim stated in the section that makes that claim.
 
-The manuscript is not under consideration elsewhere, all authors have approved the submission, and we report no competing interests. All data are public. The numbers in Sections 4.2 to 4.6 are recomputed from the deposited dumps by a single script that writes a provenance ledger, and the ledger marks the few counts whose intermediate outputs are not in the deposit rather than claiming them.
+The manuscript is not under consideration elsewhere, all authors have approved the submission, and we report no competing interests. All data are public. All numbers in the manuscript are recomputed from the deposited dumps by a single script that writes a provenance ledger; the deposit, its licence and the origin of every input are at https://github.com/yangsitaoasprin/cellgemma-lactylation-audit.
 
 On behalf of all authors,
 
