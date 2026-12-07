@@ -20,3 +20,7 @@ _pm.json
 _hf.json
 figures_en/*.png
 figures_en/*.pdf
+
+# not part of the deposit: submission correspondence
+COVER_LETTER*
+*_cover_letter*
