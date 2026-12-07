@@ -13,6 +13,13 @@ model's representation of the gene, a 2x2 design separates the two:
 
 Only conditions 2 and 3 are new. Three seeds each, random seed reset before
 every generation (same protocol as the twelve-gene panel).
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 """
 from __future__ import annotations
 import argparse, json, os, random, sys, time

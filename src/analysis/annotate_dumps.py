@@ -8,6 +8,13 @@ single "#", so they pass through untouched.
 
 Fields whose value is genuinely unknown (generation date, some harness names) say so rather than
 carrying a plausible-looking invention.
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 """
 import hashlib, json, os
 

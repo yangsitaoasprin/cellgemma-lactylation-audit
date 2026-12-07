@@ -9,6 +9,13 @@
 
 用途：为 β-丙氨酸等分子建立「同一提示词换随机种子」的重复基线，
 以判断跨扰动的 Jaccard（如 0.555）是否高于同条件重复水平。
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 """
 from __future__ import annotations
 import argparse, json, os, sys, time

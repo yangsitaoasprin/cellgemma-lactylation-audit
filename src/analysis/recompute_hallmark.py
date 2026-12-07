@@ -10,6 +10,13 @@ between 0 and 41 depending on which background is substituted.
 
 Needs scipy and the Hallmark GMT (`h.all.v2024.1.Hs.symbols.gmt`, 50 sets). Obtain it from
 MSigDB; it is not redistributed here.
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 """
 import os
 import re

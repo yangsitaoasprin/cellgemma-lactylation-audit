@@ -3,6 +3,13 @@
 The manifest is derived from the files themselves rather than from a table in this script, so a
 reader can verify it independently: hash the bytes after the header and compare with the
 `body_sha256` the header states.
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 """
 import hashlib, json, os, re
 

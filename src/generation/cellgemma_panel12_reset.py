@@ -7,6 +7,13 @@ by setting the seed once per invocation.
 
 Twelve genes x three seeds = 36 generations. Output is in the same
 `### GENE inhibition / UP: / DOWN:` format used by the earlier panel dumps.
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 """
 from __future__ import annotations
 import json, os, sys, time

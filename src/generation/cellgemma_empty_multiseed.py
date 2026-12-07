@@ -8,6 +8,13 @@ source, so the control's own variability can be reported.
 
 The perturbation block is deleted in full; instruction, cell name, source
 sentence and mean-global field are retained (same skeleton as the real runs).
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 """
 from __future__ import annotations
 import argparse, json, os, sys, time

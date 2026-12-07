@@ -1,4 +1,15 @@
-"""CellGemma genetic-perturbation panel (CRISPRi / CRISPRa), official Table M.3 format."""
+"""CellGemma genetic-perturbation panel (CRISPRi / CRISPRa), official Table M.3 format.
+
+Runs one gene-perturbation panel on one cell line and writes the Table M.3 layout: a row
+per target with its up- and down-regulated gene counts and the full lists when asked.
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
+"""
 from __future__ import annotations
 import argparse, csv, json, os, sys, time
 from datetime import datetime

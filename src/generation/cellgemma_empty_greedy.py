@@ -6,6 +6,13 @@ cellgemma_slot_and_empty_all.py and cellgemma_empty_multiseed.py; the only chang
 (do_sample=False, num_beams=1) as Section 3.6 of the manuscript states.
 
     python cellgemma_empty_greedy.py --tokens 512 --out _empty_greedy_8sources.txt
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 """
 import argparse, json, os, time
 

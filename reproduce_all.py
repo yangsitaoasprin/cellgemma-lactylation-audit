@@ -5,6 +5,13 @@
 Writes DERIVED_NUMBERS.json and NUMBER_PROVENANCE.md next to this file. Every row records the
 value, the direction convention, the number of seeds, the source file and an evidential status.
 Rows whose intermediate output is not deposited are marked not-verified rather than omitted.
+
+Author: Sitao Yang
+Affiliation: School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+             Prefecture People's Hospital, Yunnan, China
+Contact: yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+Licence: MIT for this code; the dumps and docs are CC BY 4.0 (see LICENSE and LICENSE-DATA)
+Deposit: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 """
 import itertools, json, os, re
 

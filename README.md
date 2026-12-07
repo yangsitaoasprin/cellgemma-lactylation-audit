@@ -7,6 +7,9 @@ Repository: https://github.com/yangsitaoasprin/cellgemma-lactylation-audit
 Licence: MIT for code, CC BY 4.0 for the dumps and the docs (`LICENSE`, `LICENSE-DATA`).
 Every input and its origin: `DATA_SOURCES.md`. The manuscript and its figures are not posted here.
 
+Contact: Sitao Yang, School of Pharmaceutical Sciences, Dali University, and Dali Bai Autonomous
+Prefecture People's Hospital, Yunnan, China — yangsitaoasprin@swu.edu.cn / yangsitaoasprin@126.com
+
 ## One command
 
 ```
