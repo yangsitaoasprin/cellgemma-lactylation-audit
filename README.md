@@ -84,9 +84,13 @@ custom_geneset_eval.json       machinery-touch summary for the 94-prediction sub
 custom_genesets.py             the eleven hand-built gene sets used for those counts
 empty_controls.json            the eight empty-prompt gene lists behind the Section 4.8 figures
 pathway_eval.json              per-prediction pathway results for the 96-prediction subset
-manuscript_en/                 manuscript source, figures, ledger, Word file
-submission_figures/            figure PDFs for submission
 ```
+
+## What is not here
+
+The manuscript and its figures are not part of this deposit and are not posted publicly before
+review; they are supplied to the journal. This repository carries the data, the analysis code and
+the ledger, which is what a reader needs to check a number.
 
 ## Notes on the numbers
 
